@@ -1,0 +1,26 @@
+{
+  "name": "cortex-ius",
+  "displayName": "Cortex-IUS",
+  "version": "1.0.0",
+  "description": "Italian and EU law with citations: legislation in force and Constitutional Court decisions, each statement linked to its official source. A skill for professional answers plus the Cortex-IUS connector.",
+  "author": {
+    "name": "SKYNETLAB",
+    "email": "info@skynetlab.net",
+    "url": "https://skynetlab-cortex.com"
+  },
+  "homepage": "https://skynetlab-cortex.com/cortex-ius",
+  "repository": "https://github.com/FilippoPilo/cortex-connector",
+  "license": "MIT",
+  "keywords": ["legal", "italian-law", "eu-law", "tax-law", "citations", "lawyers"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://skynetlab-cortex.com/cortex-ius",
+  "supportUrl": "https://skynetlab-cortex.com/contatti",
+  "privacyPolicyUrl": "https://skynetlab-cortex.com/privacy-cortex-ius",
+  "termsOfServiceUrl": "https://skynetlab-cortex.com/termini-cortex-ius",
+  "mcpServers": {
+    "cortex-ius": {
+      "type": "http",
+      "url": "https://skynetlab-cortex-ius-mcp.cortex-320.workers.dev/mcp"
+    }
+  }
+}

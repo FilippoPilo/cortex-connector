@@ -1,0 +1,22 @@
+{
+  "name": "skynetlab",
+  "owner": {
+    "name": "SKYNETLAB",
+    "email": "info@skynetlab.net"
+  },
+  "metadata": {
+    "description": "Plugins by SKYNETLAB: Cortex-IUS (Italian and EU law with citations) and Cortex Semantic Memory (a persistent memory across conversations and AI assistants)."
+  },
+  "plugins": [
+    {
+      "name": "cortex-ius",
+      "source": "./plugins/cortex-ius",
+      "description": "Italian and EU law with citations: legislation in force and Constitutional Court decisions, each statement linked to its official source."
+    },
+    {
+      "name": "cortex-semantic-memory",
+      "source": "./plugins/cortex-semantic-memory",
+      "description": "A persistent memory that follows you across conversations and across AI assistants."
+    }
+  ]
+}

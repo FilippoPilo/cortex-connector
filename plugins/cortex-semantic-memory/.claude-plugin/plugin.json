@@ -1,0 +1,26 @@
+{
+  "name": "cortex-semantic-memory",
+  "displayName": "Cortex Semantic Memory",
+  "version": "1.0.0",
+  "description": "A persistent memory that follows you across conversations and across AI assistants: decisions, preferences and project facts, saved and recalled with their source. A skill with the memory protocol plus the Cortex connector.",
+  "author": {
+    "name": "SKYNETLAB",
+    "email": "info@skynetlab.net",
+    "url": "https://skynetlab-cortex.com"
+  },
+  "homepage": "https://skynetlab-cortex.com",
+  "repository": "https://github.com/FilippoPilo/cortex-connector",
+  "license": "MIT",
+  "keywords": ["memory", "persistent-memory", "knowledge-base", "cross-assistant", "productivity"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://skynetlab-cortex.com/claude",
+  "supportUrl": "https://skynetlab-cortex.com/contatti",
+  "privacyPolicyUrl": "https://skynetlab-cortex.com/privacy-servizio",
+  "termsOfServiceUrl": "https://skynetlab-cortex.com/termini",
+  "mcpServers": {
+    "cortex": {
+      "type": "http",
+      "url": "https://skynetlab-cortex-saas-mcp.cortex-320.workers.dev/mcp"
+    }
+  }
+}

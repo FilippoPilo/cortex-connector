@@ -1,6 +1,6 @@
 ---
 name: cortex-ius
-description: How to use Cortex-IUS to answer questions on Italian law with verifiable sources. For AI assistants serving lawyers, tax advisers and researchers.
+description: "How to use Cortex-IUS to answer questions on Italian law with verifiable sources. For AI assistants serving lawyers, tax advisers and researchers."
 version: 0.5.1-2026-11
 ---
 

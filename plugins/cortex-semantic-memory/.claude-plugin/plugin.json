@@ -12,7 +12,7 @@
   "repository": "https://github.com/FilippoPilo/cortex-connector",
   "license": "MIT",
   "keywords": ["memory", "persistent-memory", "knowledge-base", "cross-assistant", "productivity"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://skynetlab-cortex.com/claude",
   "supportUrl": "https://skynetlab-cortex.com/contatti",
   "privacyPolicyUrl": "https://skynetlab-cortex.com/privacy-servizio",

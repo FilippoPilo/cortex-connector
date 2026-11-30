@@ -12,7 +12,7 @@
   "repository": "https://github.com/FilippoPilo/cortex-connector",
   "license": "MIT",
   "keywords": ["legal", "italian-law", "eu-law", "tax-law", "citations", "lawyers"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://skynetlab-cortex.com/cortex-ius",
   "supportUrl": "https://skynetlab-cortex.com/contatti",
   "privacyPolicyUrl": "https://skynetlab-cortex.com/privacy-cortex-ius",

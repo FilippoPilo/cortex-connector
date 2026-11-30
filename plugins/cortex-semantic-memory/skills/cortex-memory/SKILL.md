@@ -1,6 +1,6 @@
 ---
 name: cortex-memory
-description: How to use Cortex as a persistent memory across conversations and across AI assistants. Use in every session where the Cortex connector is available, before answering anything that depends on the user's work, projects, decisions or preferences, and whenever the user states something worth keeping.
+description: "How to use Cortex as a persistent memory across conversations and across AI assistants. Use in every session where the Cortex connector is available, before answering anything that depends on the user's work, projects, decisions or preferences, and whenever the user states something worth keeping."
 version: 1.2-2026-09
 ---
 

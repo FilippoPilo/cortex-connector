@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "cortex-ius",
+      "name": "skynetlab-cortex-ius",
       "source": "./plugins/cortex-ius",
       "description": "Italian and EU law with citations: legislation in force and Constitutional Court decisions, each statement linked to its official source."
     },

@@ -38,7 +38,7 @@ case law, tax authority practice or legal scholarship, and the skill tells Claud
 In Claude Code you can also install it from this repository:
 
 ```
-/plugin install cortex-ius --marketplace FilippoPilo/cortex-connector
+/plugin install skynetlab-cortex-ius --marketplace FilippoPilo/cortex-connector
 ```
 
 ## What is sent, and where

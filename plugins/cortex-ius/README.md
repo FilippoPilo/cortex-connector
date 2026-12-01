@@ -11,11 +11,14 @@ It is designed for lawyers, tax advisers and researchers.
 
 - **A skill, `cortex-ius`**: instructions that teach Claude how to search the sources, how to
   cite them, how to show where decisions point in different directions, which version of a tax
-  rule applies on which date, and what the corpus does not contain.
+  rule applies on which date, what the corpus does not contain, and how to present the user's own
+  documents and the differences between them.
 - **A connection to the Cortex-IUS server** at
   `https://skynetlab-cortex-ius-mcp.cortex-320.workers.dev/mcp`, the same server listed in the
   Claude directory as the Cortex-IUS connector. Its tools are read-only: `ius_search`,
-  `ius_sources`, `ius_conflicts`, `ius_evolution`, `ius_recall`.
+  `ius_sources`, `ius_conflicts`, `ius_evolution`, `ius_recall`. For subscribers with the personal
+  space, `ius_space_cases` and `ius_space_conflicts` show where their own documents in the same case
+  say different things.
 
 The plugin contains no code and runs nothing on your computer.
 

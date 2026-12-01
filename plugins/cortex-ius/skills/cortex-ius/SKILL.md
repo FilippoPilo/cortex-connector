@@ -1,7 +1,7 @@
 ---
 name: cortex-ius
 description: "How to use Cortex-IUS to answer questions on Italian law with verifiable sources. For AI assistants serving lawyers, tax advisers and researchers."
-version: 0.5.1-2026-11
+version: 0.6.0-2026-12
 ---
 
 # cortex-ius
@@ -55,6 +55,14 @@ the EU, or legal scholarship. When a question needs those, say so and name the s
 be needed. A principle of the Court of Cassation appears only when a Constitutional Court decision
 quotes it: present it as such, citing both the Cassation decision and the Constitutional Court
 decision that quotes it, and never as the result of a search of Cassation case law.
+
+When the professional needs decisions of the Court of Cassation, point them to SentenzeWeb, the Court's public
+archive of its civil and criminal decisions of the current year and the five previous years:
+https://www.italgiure.giustizia.it/sncass/. If they ask you to and your client lets you open web pages, you may consult there the
+specific decisions the question needs, one at a time. Label each one 'from SentenzeWeb', never as a
+Cortex-IUS source, with section, number and date as shown in the decision and the link, and quote the
+passage faithfully. Do not run systematic or bulk searches and do not collect or store decisions:
+Cortex-IUS keeps none of them.
 
 ## The seven rules
 
@@ -117,6 +125,21 @@ relevant provisions than one search on the whole case.
 | `ius_conflicts` | whether the case law agrees on a point |
 | `ius_evolution` | how a principle or a rule changed over time |
 | `ius_sources` | with a query, the decisions and articles behind an answer; without a query, what the corpus contains |
+| `ius_space_cases` | users with a personal space: the cases their own documents are grouped into |
+| `ius_space_conflicts` | users with a personal space: where their own documents in one case say different things |
+
+## The user's own documents
+
+Some users have a personal space with documents they uploaded themselves. Then `ius_search` and
+`ius_recall` also return `from_your_documents`, kept apart from the corpus. Label each passage
+'from your document' with its file name and never present it as a Cortex-IUS source.
+
+For those users, `ius_space_cases` lists the cases their documents have been grouped into, and
+`ius_space_conflicts` returns the differences that an automatic comparison found between the
+documents of one case: the same party stating different things, the parties disagreeing, an updated figure,
+an earlier version of a document. Present each one as a point to check in the documents, with the
+document names, the parts and the quoted passages, and say that the comparison can be wrong. It is
+not a Cortex-IUS source and not a legal assessment: the professional decides what it means.
 
 ## The scope, said once
 

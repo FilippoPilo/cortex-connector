@@ -1,6 +1,6 @@
 # Cortex — Semantic Memory for AI Agents
 
-> One external brain, model-agnostic, in production. Connect it to Claude in two minutes — free trial, no credit card.
+> One external brain, model-agnostic, in production. Connect it to Claude in two minutes, then start the 15-day free trial of Cortex Pro.
 
 **Cortex** is a patent-pending semantic memory infrastructure developed by [SKYNETLAB](https://skynetlab.net/) (Bergamo, Italy). Connected to your AI assistant as a remote MCP connector, it lets your conversations **save decisions, context and sources — and find them again in every later session**. Your AI remembers, and can show *why* it remembers.
 

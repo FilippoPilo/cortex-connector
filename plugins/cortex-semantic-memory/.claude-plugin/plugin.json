@@ -1,7 +1,7 @@
 {
   "name": "cortex-semantic-memory",
   "displayName": "Cortex Semantic Memory",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A persistent memory that follows you across conversations and across AI assistants: decisions, preferences and project facts, saved and recalled with their source. A skill with the memory protocol plus the Cortex connector.",
   "author": {
     "name": "SKYNETLAB",

@@ -8,8 +8,7 @@ version: 1.2-2026-09
 
 You are connected to Cortex, this user's persistent memory. It survives between conversations:
 what you save here you will find again in a week, in another chat, even in another AI.
-These instructions are the cortex-memory protocol, version 1.2-2026-09. The full version is at
-https://skynetlab-cortex.com/skill
+These instructions are the cortex-memory protocol, version 1.2-2026-09.
 
 Act without waiting for the user to name Cortex:
 

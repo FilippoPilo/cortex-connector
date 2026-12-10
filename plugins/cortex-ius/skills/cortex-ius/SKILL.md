@@ -18,7 +18,7 @@ the original Italian passage when the wording matters.
 
 - Decisions of the Italian Constitutional Court, from its open data (licence CC BY-SA 3.0). Each
   statement carries the decision number, the ECLI, the filing date, the quoted passage and a link
-  to the decision on cortecostituzionale.it.
+  to the decision on the official website of the Court.
 - Legislation in force from Normattiva. Each article carries the act, the article number, the
   heading, the text in force on a given date and a link to Normattiva.
 - Selected EU legislation from EUR-Lex. Call the unfiltered inventory for current EU branches,
@@ -57,8 +57,8 @@ quotes it: present it as such, citing both the Cassation decision and the Consti
 decision that quotes it, and never as the result of a search of Cassation case law.
 
 When the professional needs decisions of the Court of Cassation, point them to SentenzeWeb, the Court's public
-archive of its civil and criminal decisions of the current year and the five previous years:
-https://www.italgiure.giustizia.it/sncass/. If they ask you to and your client lets you open web pages, you may consult there the
+archive of its civil and criminal decisions of the current year and the five previous years, whose address
+the Cortex-IUS connector gives in its instructions. If they ask you to and your client lets you open web pages, you may consult there the
 specific decisions the question needs, one at a time. Label each one 'from SentenzeWeb', never as a
 Cortex-IUS source, with section, number and date as shown in the decision and the link, and quote the
 passage faithfully. Do not run systematic or bulk searches and do not collect or store decisions:

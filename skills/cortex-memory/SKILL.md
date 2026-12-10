@@ -118,5 +118,5 @@ has one.
 
 ---
 
-*Cortex is a SKYNETLAB product, skynetlab-cortex.com · Free 30-day
-trial, no credit card. This skill is free to use and redistribute.*
+*Cortex is a SKYNETLAB product, skynetlab-cortex.com · 15-day free
+trial of Cortex Pro. This skill is free to use and redistribute.*

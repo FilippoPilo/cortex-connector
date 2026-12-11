@@ -1,7 +1,7 @@
 ---
 name: cortex-med
-description: How to use Cortex-Med to bring published evidence to bear on a clinical or research question. For AI assistants serving healthcare professionals and researchers.
-version: 2.1-2026-12
+description: "How to use Cortex-Med to bring published evidence to bear on a clinical or research question. For AI assistants serving healthcare professionals and researchers."
+version: "2.1-2026-12"
 ---
 
 # cortex-med

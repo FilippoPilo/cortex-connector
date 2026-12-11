@@ -23,8 +23,7 @@ The plugin contains no code and runs nothing on your computer.
 
 1. Install the plugin and connect Cortex.
 2. Sign in with Google or with your email. Your personal memory space is created at the first
-   sign-in; to use it, start the 15-day free trial of Cortex Pro (a card is required), and plans are described at
-   https://skynetlab-cortex.com.
+   sign-in; plans are described at https://skynetlab-cortex.com.
 3. Work as usual. You can also ask directly: "Remember that I prefer short answers", or "What did
    we decide about the supplier?"
 

@@ -1,7 +1,7 @@
 ---
 name: cortex-ius
 description: "How to use Cortex-IUS to answer questions on Italian law with verifiable sources. For AI assistants serving lawyers, tax advisers and researchers."
-version: 0.6.0-2026-12
+version: 0.6.1-2026-12
 ---
 
 # cortex-ius
@@ -57,8 +57,8 @@ quotes it: present it as such, citing both the Cassation decision and the Consti
 decision that quotes it, and never as the result of a search of Cassation case law.
 
 When the professional needs decisions of the Court of Cassation, point them to SentenzeWeb, the Court's public
-archive of its civil and criminal decisions of the current year and the five previous years, whose address
-the Cortex-IUS connector gives in its instructions. If they ask you to and your client lets you open web pages, you may consult there the
+archive of its civil and criminal decisions of the current year and the five previous years, on the
+Italgiure portal of the Italian Ministry of Justice. If they ask you to and your client lets you open web pages, you may consult there the
 specific decisions the question needs, one at a time. Label each one 'from SentenzeWeb', never as a
 Cortex-IUS source, with section, number and date as shown in the decision and the link, and quote the
 passage faithfully. Do not run systematic or bulk searches and do not collect or store decisions:

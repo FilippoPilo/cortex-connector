@@ -1,0 +1,33 @@
+{
+  "name": "skynetlab-cortex-med",
+  "displayName": "Cortex-Med",
+  "version": "1.0.0",
+  "description": "Medical literature with its sources, for healthcare professionals and researchers: every statement linked to its PubMed record, with the level of evidence and, where reported, the population studied. A skill for evidence-based answers plus the Cortex-Med connector.",
+  "author": {
+    "name": "SKYNETLAB",
+    "email": "info@skynetlab.net",
+    "url": "https://skynetlab-cortex.com"
+  },
+  "homepage": "https://skynetlab-cortex.com/cortex-med",
+  "repository": "https://github.com/FilippoPilo/cortex-connector",
+  "license": "MIT",
+  "keywords": [
+    "medical",
+    "biomedical-literature",
+    "pubmed",
+    "evidence",
+    "citations",
+    "research"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://skynetlab-cortex.com/cortex-med",
+  "supportUrl": "https://skynetlab-cortex.com/contatti",
+  "privacyPolicyUrl": "https://skynetlab-cortex.com/privacy-cortex-med",
+  "termsOfServiceUrl": "https://skynetlab-cortex.com/termini-cortex-med",
+  "mcpServers": {
+    "cortex-med": {
+      "type": "http",
+      "url": "https://skynetlab-cortex-med-mcp.cortex-320.workers.dev/mcp"
+    }
+  }
+}

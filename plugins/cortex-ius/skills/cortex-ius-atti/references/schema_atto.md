@@ -14,4 +14,4 @@ Adatta i titoli al tipo di atto (citazione, ricorso, comparsa, memoria, diffida,
 6. **Elenco dei documenti.** [DOC. 1], [DOC. 2] e così via.
 7. **Luogo, data, firma.** Segnaposto.
 
-Dopo l'atto, separata da una riga, la **nota per l'avvocato** con le cinque voci di SKILL.md.
+Dopo l'atto, separata da una riga, la **nota per l'avvocato** con le cinque voci indicate nella skill.

@@ -19,7 +19,7 @@ Chi chiede è un avvocato. Vuole una bozza da cui partire, con fonti vere e veri
 2. **Elenca le questioni.** Prima le preliminari: giurisdizione e competenza, rito, condizioni di procedibilità (per esempio mediazione o negoziazione assistita obbligatorie), validità delle clausole in gioco (deroga al foro, esonero da responsabilità, clausole vessatorie), decadenze e prescrizione. Poi il merito: una questione per ogni domanda o eccezione.
 3. **Cerca le fonti, una questione alla volta.** Chiama ius_search una volta per questione. Se i fatti sono passati, passa as_of con la data dei fatti. Se un testo ha text_truncated: true, apri il suo source_link prima di citarlo. Se le fonti si contraddicono, chiama ius_conflicts.
 4. **Cerca la Cassazione.** Cortex-IUS non la contiene. Se puoi cercare sul web, cerca tu adesso su SentenzeWeb, il portale Italgiure del Ministero della giustizia: al massimo cinque pronunce per tutto l'atto, le più pertinenti e recenti. Se non puoi cercare, lascia [GIURISPRUDENZA DA INSERIRE] e dillo nella nota finale.
-5. **Scrivi la bozza** seguendo references/schema_atto.md, poi la nota per l'avvocato.
+5. **Scrivi la bozza** seguendo lo schema nel file schema_atto della cartella references, poi la nota per l'avvocato.
 6. **Se l'avvocato ti dà una sua bozza da controllare**, non riscriverla da capo. Verifica ogni norma e ogni sentenza citata: esiste? È il testo in vigore alla data dei fatti? Dice quello che l'atto le fa dire? Poi segnala le questioni preliminari mancanti e le fonti utili non citate, e proponi le modifiche punto per punto. Riscrivi l'atto solo se te lo chiede.
 
 ## Regole
@@ -41,4 +41,4 @@ Chi chiede è un avvocato. Vuole una bozza da cui partire, con fonti vere e veri
 
 ## Esempio
 
-Un esempio di bozza nel formato giusto è in references/esempio_bozza.md. Copia il formato, non il contenuto: non citare le norme dell'esempio se non le hai lette per l'atto in corso.
+Un esempio di bozza nel formato giusto è nel file esempio_bozza della cartella references. Copia il formato, non il contenuto: non citare le norme dell'esempio se non le hai lette per l'atto in corso.

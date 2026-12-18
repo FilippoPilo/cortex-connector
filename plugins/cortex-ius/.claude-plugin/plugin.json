@@ -1,7 +1,7 @@
 {
   "name": "skynetlab-cortex-ius",
   "displayName": "Cortex-IUS",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Italian and EU law with citations: legislation in force and Constitutional Court decisions, each statement linked to its official source. Two skills, for professional answers and for drafts of legal documents to be checked by the lawyer, plus a read-only connector to the Cortex-IUS server.",
   "author": {
     "name": "SKYNETLAB",

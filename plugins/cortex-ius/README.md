@@ -19,6 +19,12 @@ It is designed for lawyers, tax advisers and researchers.
   preliminary questions before the merits, and ends with a note on what was verified and what the
   lawyer must decide, complete and check. The draft is a starting point: the lawyer reviews,
   completes and signs it.
+- **The cortex-ius-siti skill** (in Italian): the legal checklist of a website, an app or an online
+  shop aimed at Italy or the EU, such as the operator's details, privacy notice, cookies, marketing,
+  sales to consumers, prices, platforms, accessibility, AI transparency and sectors like food,
+  medicines and short-term rentals. For each obligation it gives the article, the link to the
+  official source and, on request, drafts of the texts to publish, with placeholders for the data
+  to complete. The checklist is a starting point to be verified by a professional.
 - **A connection to the Cortex-IUS server**, the same server listed in the Claude directory as the
   Cortex-IUS connector. Its tools are read-only: search, sources, conflicts, evolution and recall.
   For subscribers with the personal space, two more tools show the cases into which their own
@@ -30,8 +36,10 @@ The plugin contains no code and runs nothing on your computer.
 
 Italian legislation in force from Normattiva, article by article, across more than 30 branches of
 law; selected EU legislation from EUR-Lex; decisions of the Italian Constitutional Court, published
-as open data. It does not contain the Court of Cassation's own archive, lower-court case law, tax
-authority practice or legal scholarship, and the skills tell Claude to say so.
+as open data; circulars, resolutions and answers to ruling requests of the Italian Revenue Agency;
+guidelines of the Italian data protection authority, of the EDPB and of AgID, and the W3C WCAG 2.2.
+It does not contain the Court of Cassation's own archive, lower-court case law or legal
+scholarship, and the skills tell Claude to say so.
 
 ## How to use it
 

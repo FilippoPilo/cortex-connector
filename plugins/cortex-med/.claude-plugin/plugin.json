@@ -1,7 +1,7 @@
 {
   "name": "skynetlab-cortex-med",
   "displayName": "Cortex-Med",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Medical literature with its sources, for healthcare professionals and researchers: every statement linked to its PubMed record, with the level of evidence and, where reported, the population studied. A skill for evidence-based answers plus the Cortex-Med connector.",
   "author": {
     "name": "SKYNETLAB",
